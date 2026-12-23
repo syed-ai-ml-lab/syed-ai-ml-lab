@@ -1,34 +1,63 @@
-Hi, I'm Syed Razviuddin
-A Machine Learning enthusiast passionate about building predictive systems and deploying ML applications.
+# Hi, I'm Syed Razviuddin 👋
+
+### Machine Learning | Generative AI | AI Engineering
+
+I'm a final-year B.Tech Computer Science student specializing in Artificial Intelligence and Machine Learning.
+
+I enjoy building practical AI applications and exploring how Machine Learning, Deep Learning, and Generative AI can solve real-world problems.
+
+My experience includes developing predictive ML models, working with NLP and semantic search, building RAG-based applications, and exploring multi-agent AI workflows.
+
+Currently focused on strengthening my skills in **Generative AI, LLM applications, AI agents, and production-ready AI systems.**
 
 ---
 
-==>Projects:
+### 🚀 Featured Projects
 
-* Heart Disease Prediction Web App
-* Heart Disease Prediction
-* Credit Card Fraud Detection
-*  Predict Car Prices  
-* ML Model Explainability using SHAP
-* MNIST Digit Classifier
-* Cats vs Dogs Classifier(image classsification)
+**Generative AI & AI Engineering**
 
----
+- **AI Research Assistant** – A RAG-based research application with a multi-agent workflow using LangGraph.
+- **Enterprise Document Assistant** – A document question-answering application using embeddings, FAISS, and semantic retrieval.
+- **AI Study Assistant** – An interactive AI-powered study assistant built using Gemini and Streamlit.
+- **Semantic Job Search** – A semantic matching application using Sentence Transformers and cosine similarity.
 
-==> 🛠 Tech Stack:
+**Machine Learning & Deep Learning**
 
-Python | Scikit-learn | Pandas | Streamlit | Git
-
----
-
-==>Currently Learning:
-
-Advanced Machine Learning Systems and Deployment
+- Heart Disease Prediction
+- Credit Card Fraud Detection
+- Car Price Prediction
+- ML Model Explainability using SHAP
+- MNIST Digit Classification
+- Cats vs Dogs Image Classification
 
 ---
 
-## 🌐 Connect With Me
+### 🛠️ Technical Skills
 
-* GitHub: https://github.com/syed-ai-ml-lab
-* LinkedIn: https://www.linkedin.com/in/syed-razviuddin/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3ByzyElYL5TbaIL0Bsrf%2BeXQ%3D%3D
+**Programming:** Python, SQL
 
+**Machine Learning:** Scikit-learn, XGBoost, TensorFlow, Keras
+
+**Generative AI:** LLMs, RAG, LangChain, LangGraph, Prompt Engineering
+
+**Vector Search:** FAISS, Sentence Transformers
+
+**Data Analysis:** NumPy, Pandas, Matplotlib
+
+**Application Development:** Streamlit, Git, GitHub
+
+---
+
+### 📚 Currently Learning
+
+- Advanced RAG architectures
+- Multi-agent AI systems
+- AI application development and deployment
+- MLOps and production AI workflows
+
+---
+
+### 🌐 Connect With Me
+
+- **GitHub:** https://github.com/syed-ai-ml-lab
+- **LinkedIn:** https://www.linkedin.com/in/syed-razviuddin/
